@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: Please cite this software when using TWMM-S.
+title: 'TWMM-S: Scale-adaptive registration of rock photographs and micro-CT slices'
+type: software
+authors:
+- family-names: 郑
+  given-names: 智文
+- family-names: 孙
+  given-names: 华峰
+- family-names: 于
+  given-names: 赫楠
+- family-names: 孙
+  given-names: 珍军
+- family-names: 毋
+  given-names: 腾飞
+- family-names: 何
+  given-names: 燕萍
+- family-names: 官
+  given-names: 梦凡
+version: 1.0.0
+license: MIT
+repository-code: https://github.com/NICK-ZZW/TWMM-S
+url: https://github.com/NICK-ZZW/TWMM-S
+keywords:
+- micro-CT
+- digital rock physics
+- multimodal image registration
+references:
+- type: article
+  authors:
+  - family-names: Meng
+    given-names: L.
+  - family-names: Zhou
+    given-names: J.
+  - family-names: Liu
+    given-names: S.
+  - family-names: Wang
+    given-names: Z.
+  - family-names: Zhang
+    given-names: X.
+  - family-names: Ding
+    given-names: L.
+  - family-names: Shen
+    given-names: L.
+  - family-names: Wang
+    given-names: S.
+  title: A robust registration method for UAV thermal infrared and visible images
+    taken by dual-cameras
+  year: 2022
+  journal: ISPRS Journal of Photogrammetry and Remote Sensing
+  volume: 192
+  doi: 10.1016/j.isprsjprs.2022.08.018
+  url: https://github.com/mlxljz/TWMM
+- type: article
+  authors:
+  - family-names: Ye
+    given-names: Y.
+  - family-names: Bruzzone
+    given-names: L.
+  - family-names: Shan
+    given-names: J.
+  - family-names: Bovolo
+    given-names: F.
+  - family-names: Zhu
+    given-names: Q.
+  title: Fast and robust matching for multimodal remote sensing image registration
+  year: 2019
+  journal: IEEE Transactions on Geoscience and Remote Sensing
+  volume: 57
+  doi: 10.1109/TGRS.2019.2924684
